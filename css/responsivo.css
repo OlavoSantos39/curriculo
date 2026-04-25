@@ -1,0 +1,107 @@
+/* Ajustes gerais para telas menores */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    header button {
+        display: none;
+    }
+
+    header ul {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+    }
+
+    header ul button {
+        margin: 5px 0;
+        width: 100%;
+    }
+
+    main {
+        padding: 10px;
+        h2 {
+            font-size: 1.5rem;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+
+    #sobre p {
+        font-size: 1rem;
+        line-height: 1.5;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .foto-perfil {
+        width: 150px;
+        height: auto;
+        border-radius: 50%;
+        margin: 10px auto;
+        display: block;
+    }
+
+    .card, .card-projeto {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+        box-sizing: border-box;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card-projeto p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .midia {
+        display: flex;
+        flex-direction: unset;
+        align-items: center;
+        margin-top: 15px;
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Ajustes extras para telas muito pequenas (celulares até 480px) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    .midia a {
+        display: block;
+        margin: 8px 0;
+    }
+}
